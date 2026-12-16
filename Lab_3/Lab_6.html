@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+* {
+  box-sizing: border-box;
+}
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    color: darkgreen;
+}
+p{
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: darkorchid;
+}
+.flex-container {
+  display: flex;
+  flex-direction: row;
+}
+.flex-item {
+  background-color: #f1f1f1;
+  padding: 10px;
+  font-size: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+  width: 100%;
+}
+@media (max-width: 600px) {
+  .flex-container {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+<h1>Responsive Flexbox</h1>
+<p>Navigation Bar</p>
+<p><strong>Resize the browser window to see the effect.</strong></p>
+<div class="flex-container">
+  <div class="flex-item">Home</div>
+  <div class="flex-item">About</div>
+  <div class="flex-item">Contact</div>  
+</div>
+</body>
+</html>
+
+
