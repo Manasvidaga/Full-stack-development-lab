@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            color: darkgreen;
+            font-size: large;
+        }
+        #mydiv{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: crimson;
+        }
+        ul {
+         background: powderblue;
+         padding: 20px;
+         font-size: larger;
+        }
+        ul li {
+        background: mistyrose;
+        color: darkblue;
+        margin: 5px;
+        font-size: large;
+       }
+       li:nth-child(even){
+        background: darkgrey;
+       }
+       a {
+       color: darkmagenta;
+       background-color: yellow;
+       font-size: larger;
+        }
+        a:hover {
+         color: darkturquoise;
+        }
+        p::first-letter {
+         color: red;
+         font-size: xx-large;
+         }
+         h1::before {
+        content: "★ "; 
+        color: darkorchid;  
+        font-size: 1.2em;
+    }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Selectors & Basic Styling</h1>
+    <p>Objective is to learn to target elements via element, class, id, attribute, pseudo-class and pseudo-element selectors</p>
+    <ul>Types of CSS
+        <li>Inline CSS</li>
+        <li>Internal CSS</li>
+        <li>External CSS</li>
+    </ul>
+    <div class="myDiv" id="mydiv">
+        <h2>This is a heading in a div element</h2>
+        <p>This is some text in a div element.</p>
+      </div>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"> All about css</a>
+</body>
+</html>
